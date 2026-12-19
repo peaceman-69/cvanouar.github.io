@@ -1058,3 +1058,10 @@ Home
     color: var(--white);
     background-color: var(--main-color);
 }
+
+/* Amelioration lisibilite & contraste LabHome */
+body { color: #18293c !important; }
+p { color: #243649; line-height: 1.7; }
+.main { box-shadow: 0 12px 35px rgba(24, 41, 60, 0.12); }
+.portfolio-item-thumbnail { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.portfolio-item:hover .portfolio-item-thumbnail { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12); }
